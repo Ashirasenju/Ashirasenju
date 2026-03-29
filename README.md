@@ -5,7 +5,7 @@
 ## 🎓 About Me
  
 - 🏫 Currently studying **Computer Science** @ **EPITA**
-- 🌱 Learning **C, C++, Math, Physics and other Computer related subjects**
+- 🌱 Learning **C, C++, Math, Physics and other Computer Science related subjects**
 - 🔭 Working on **My clone of APT : RATP**
 - 💡 Interested in **Cybersecurity**, **the C languages**, and **Mathematics**
 - 🌍 Based in **Paris, France**
