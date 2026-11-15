@@ -44,24 +44,6 @@
  
 ## 🚀 Featured Projects
  
-### 📌 RATP
-> *A Fast and modern clone of APT*
- 
-- 🔧 Built with: `C++` · `Python` · `Flask`, `SQLite`
-- ✨ Key feature: You can make & publish your own packages with one tool !
-- 📅 Status:  `Work In Progress`
- 
----
- 
-### 📌 CPass
-> *CLI Password manager*
- 
-- 🔧 Built with: `C`
-- ✨ Key feature: Coded with my own cryptographic functions !
-- 📅 Status: `In Progress`
- 
----
- 
 ### 📌 BloodLine Heritage
 > *My First 3D video game created for an EPITA project with my team : the Sudoers 🦾*
  
@@ -70,10 +52,18 @@
 - 📅 Status: `Completed`
  
 ---
+### 📌 RATP
+> *A Fast and modern clone of APT*
  
+- 🔧 Built with: `C++` · `Python` · `Flask`, `SQLite`
+- ✨ Key feature: You can make & publish your own packages with one tool !
+- 📅 Status:  `Work In Progress`
+ 
+
 ## 📚 Currently Learning
  
 - [ ] C
+- [ ] Rust
 - [ ] Math
 - [ ] Physics
  
