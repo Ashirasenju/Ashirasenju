@@ -58,7 +58,17 @@
 - 🔧 Built with: `C++` · `Python` · `Flask`, `SQLite`
 - ✨ Key feature: You can make & publish your own packages with one tool !
 - 📅 Status:  `Work In Progress`
+
+---
+### 📌 OCR Hidden Word
+> *EPITA project to build an app solving hidden words puzzle with an OCR.*
  
+- 🔧 Built with: `C` · `SDL2` · `ImageMagick`
+- ✨ Key feature: Solve hidden words puzzles.
+- 📅 Status:  `Completed`
+
+
+
 
 ## 📚 Currently Learning
  
